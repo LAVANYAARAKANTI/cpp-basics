@@ -10,6 +10,7 @@ int main()
     sub = a-b;
     mul = a*b;
     div = (float)a/b;
+
     cout<<"Addition of two numbers : "<<sum<<endl;
     cout<<"Subtraction of two numbers : "<<sub<<endl;
     cout<<"Multiplication of two numbers : "<<mul<<endl;
